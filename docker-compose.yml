@@ -1,0 +1,8 @@
+services:
+  hass-proxy:
+    build: .
+    ports:
+      - "8122:8122"
+    env_file:
+      - .env
+    restart: unless-stopped

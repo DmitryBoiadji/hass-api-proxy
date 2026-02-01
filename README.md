@@ -14,7 +14,10 @@ cp .env.example .env
 HASS_URL=http://homeassistant.local:8123
 HASS_TOKEN=your_long_lived_access_token
 ALLOWED_ENTITIES=sensor.living_room_*,light.kitchen_*,switch.bedroom_main
+HASS_VERIFY_SSL=true
 ```
+
+Set `HASS_VERIFY_SSL=false` if using HTTPS with a self-signed certificate.
 
 Wildcards supported:
 - `*` matches any characters (e.g., `sensor.temperature_*` matches `sensor.temperature_living_room`)
